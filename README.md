@@ -1,4 +1,4 @@
-# 🔐 Luxury Password Generator
+# 🔐 Random Password Generator
 
 A modern, secure, and elegant **Luxury Password Generator** built using  
 **HTML, CSS, and JavaScript**, featuring a premium dark UI with gold accents.
@@ -33,7 +33,7 @@ custom preferences such as length and character types.
 
 ## 🚀 Live Demo
 
-🔗 https://your-username.github.io/luxury-password-generator/
+🔗 file:///C:/Users/3TEE/Desktop/Password-Generator/index.html/
 
 > Replace `your-username` with your actual GitHub username.
 
